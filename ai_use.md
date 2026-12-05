@@ -225,3 +225,19 @@ The changes made:
 * **New:** I changed the heading and table of content structure to remove empty fields.
 
 
+## Refining Project
+1. **What tool was used:**
+
+Google Gemini
+
+2. **What it was used for:**
+
+I used Gemini to add captions to the tables and images and format my references to APA 7.
+
+3. **The prompt(s) used:**
+* "Create captions for the tables and the images"  
+* "Create apa 7 citations"
+
+4. **What I kept vs. what I changed:**  
+* **Kept:** I kept all of the generated captions and citations that Gemini suggested on the document
+* **New:** I added a cover title, page numbers, and reformatted the document from pageless on google docs to pages. I also modfified the table of contents to add page numbers on it as well.
